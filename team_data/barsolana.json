@@ -1,0 +1,677 @@
+[
+    {
+        "name": "dfverf",
+        "pos": "DEF",
+        "age": 23,
+        "number": 23,
+        "physical": {
+            "speed": 23,
+            "stamina": 56,
+            "strength": 76,
+            "agility": 7
+        },
+        "technical": {
+            "passing": 6,
+            "shooting": 23,
+            "dribbling": 76,
+            "tackling": 67,
+            "heading": 23,
+            "ball_control": 23,
+            "defense": 34
+        },
+        "mental": {
+            "positioning": 23,
+            "vision": 6,
+            "decision_making": 76,
+            "teamwork": 23,
+            "leadership": 76,
+            "composure": 7
+        },
+        "advanced": {
+            "work_rate": 34,
+            "temperament": 34,
+            "crossing": 34,
+            "heading": 34,
+            "positioning_sense": 34,
+            "aggression": 34,
+            "experience": 23,
+            "form": 23,
+            "injury_risk": 23,
+            "potential": 56
+        },
+        "fitness": 100,
+        "form": 100,
+        "injury_proneness": 50,
+        "discipline": 50
+    },
+    {
+        "name": "erferf",
+        "pos": "MID",
+        "age": 33,
+        "number": 56,
+        "physical": {
+            "speed": 45,
+            "stamina": 34,
+            "strength": 5,
+            "agility": 45
+        },
+        "technical": {
+            "passing": 54,
+            "shooting": 34,
+            "dribbling": 4,
+            "tackling": 45,
+            "heading": 23,
+            "ball_control": 55,
+            "defense": 45
+        },
+        "mental": {
+            "positioning": 23,
+            "vision": 64,
+            "decision_making": 5,
+            "teamwork": 23,
+            "leadership": 45,
+            "composure": 4
+        },
+        "advanced": {
+            "work_rate": 34,
+            "temperament": 34,
+            "crossing": 34,
+            "heading": 34,
+            "positioning_sense": 34,
+            "aggression": 34,
+            "experience": 23,
+            "form": 23,
+            "injury_risk": 23,
+            "potential": 23
+        },
+        "fitness": 100,
+        "form": 100,
+        "injury_proneness": 50,
+        "discipline": 50
+    },
+    {
+        "name": "ferferf",
+        "pos": "FWD",
+        "age": 28,
+        "number": 56,
+        "physical": {
+            "speed": 43,
+            "stamina": 45,
+            "strength": 64,
+            "agility": 56
+        },
+        "technical": {
+            "passing": 64,
+            "shooting": 45,
+            "dribbling": 56,
+            "tackling": 6,
+            "heading": 23,
+            "ball_control": 54,
+            "defense": 34
+        },
+        "mental": {
+            "positioning": 23,
+            "vision": 66,
+            "decision_making": 4,
+            "teamwork": 23,
+            "leadership": 34,
+            "composure": 45
+        },
+        "advanced": {
+            "work_rate": 34,
+            "temperament": 23,
+            "crossing": 23,
+            "heading": 23,
+            "positioning_sense": 23,
+            "aggression": 23,
+            "experience": 23,
+            "form": 23,
+            "injury_risk": 23,
+            "potential": 23
+        },
+        "fitness": 100,
+        "form": 100,
+        "injury_proneness": 50,
+        "discipline": 50
+    },
+    {
+        "name": "eferferf",
+        "pos": "GK",
+        "age": 25,
+        "number": 43,
+        "physical": {
+            "speed": 43,
+            "stamina": 54,
+            "strength": 44,
+            "agility": 43
+        },
+        "technical": {
+            "passing": 34,
+            "shooting": 7,
+            "dribbling": 45,
+            "tackling": 56,
+            "heading": 23,
+            "ball_control": 56,
+            "defense": 23
+        },
+        "mental": {
+            "positioning": 23,
+            "vision": 45,
+            "decision_making": 6,
+            "teamwork": 23,
+            "leadership": 55,
+            "composure": 5
+        },
+        "advanced": {
+            "work_rate": 23,
+            "temperament": 23,
+            "crossing": 23,
+            "heading": 23,
+            "positioning_sense": 23,
+            "aggression": 23,
+            "experience": 23,
+            "form": 23,
+            "injury_risk": 23,
+            "potential": 23
+        },
+        "fitness": 100,
+        "form": 100,
+        "injury_proneness": 50,
+        "discipline": 50
+    },
+    {
+        "name": "sdvsf",
+        "pos": "DEF",
+        "age": 22,
+        "number": 55,
+        "physical": {
+            "speed": 6,
+            "stamina": 23,
+            "strength": 0,
+            "agility": 56
+        },
+        "technical": {
+            "passing": 56,
+            "shooting": 0,
+            "dribbling": 56,
+            "tackling": 67,
+            "heading": 23,
+            "ball_control": 7,
+            "defense": 0
+        },
+        "mental": {
+            "positioning": 23,
+            "vision": 54,
+            "decision_making": 56,
+            "teamwork": 23,
+            "leadership": 78,
+            "composure": 54
+        },
+        "advanced": {
+            "work_rate": 23,
+            "temperament": 23,
+            "crossing": 23,
+            "heading": 23,
+            "positioning_sense": 23,
+            "aggression": 23,
+            "experience": 32,
+            "form": 23,
+            "injury_risk": 23,
+            "potential": 23
+        },
+        "fitness": 100,
+        "form": 100,
+        "injury_proneness": 50,
+        "discipline": 50
+    },
+    {
+        "name": "sdfsdf",
+        "pos": "MID",
+        "age": 30,
+        "number": 45,
+        "physical": {
+            "speed": 45,
+            "stamina": 45,
+            "strength": 6,
+            "agility": 5
+        },
+        "technical": {
+            "passing": 6,
+            "shooting": 65,
+            "dribbling": 54,
+            "tackling": 54,
+            "heading": 23,
+            "ball_control": 45,
+            "defense": 32
+        },
+        "mental": {
+            "positioning": 23,
+            "vision": 56,
+            "decision_making": 45,
+            "teamwork": 23,
+            "leadership": 54,
+            "composure": 56
+        },
+        "advanced": {
+            "work_rate": 23,
+            "temperament": 23,
+            "crossing": 23,
+            "heading": 23,
+            "positioning_sense": 23,
+            "aggression": 23,
+            "experience": 23,
+            "form": 23,
+            "injury_risk": 23,
+            "potential": 23
+        },
+        "fitness": 100,
+        "form": 100,
+        "injury_proneness": 50,
+        "discipline": 50
+    },
+    {
+        "name": "jhgf",
+        "pos": "FWD",
+        "age": 26,
+        "number": 1,
+        "physical": {
+            "speed": 56,
+            "stamina": 54,
+            "strength": 45,
+            "agility": 45
+        },
+        "technical": {
+            "passing": 67,
+            "shooting": 65,
+            "dribbling": 32,
+            "tackling": 6,
+            "heading": 23,
+            "ball_control": 45,
+            "defense": 23
+        },
+        "mental": {
+            "positioning": 43,
+            "vision": 54,
+            "decision_making": 65,
+            "teamwork": 23,
+            "leadership": 45,
+            "composure": 6
+        },
+        "advanced": {
+            "work_rate": 23,
+            "temperament": 23,
+            "crossing": 23,
+            "heading": 23,
+            "positioning_sense": 23,
+            "aggression": 23,
+            "experience": 34,
+            "form": 34,
+            "injury_risk": 34,
+            "potential": 34
+        },
+        "fitness": 100,
+        "form": 100,
+        "injury_proneness": 50,
+        "discipline": 50
+    },
+    {
+        "name": "uyg",
+        "pos": "DEF",
+        "age": 31,
+        "number": 54,
+        "physical": {
+            "speed": 67,
+            "stamina": 54,
+            "strength": 67,
+            "agility": 54
+        },
+        "technical": {
+            "passing": 54,
+            "shooting": 67,
+            "dribbling": 67,
+            "tackling": 45,
+            "heading": 34,
+            "ball_control": 80,
+            "defense": 23
+        },
+        "mental": {
+            "positioning": 34,
+            "vision": 45,
+            "decision_making": 65,
+            "teamwork": 34,
+            "leadership": 7,
+            "composure": 65
+        },
+        "advanced": {
+            "work_rate": 23,
+            "temperament": 23,
+            "crossing": 87,
+            "heading": 23,
+            "positioning_sense": 23,
+            "aggression": 23,
+            "experience": 34,
+            "form": 34,
+            "injury_risk": 34,
+            "potential": 34
+        },
+        "fitness": 100,
+        "form": 100,
+        "injury_proneness": 50,
+        "discipline": 50
+    },
+    {
+        "name": "dfghgfd",
+        "pos": "MID",
+        "age": 29,
+        "number": 6,
+        "physical": {
+            "speed": 46,
+            "stamina": 76,
+            "strength": 45,
+            "agility": 65
+        },
+        "technical": {
+            "passing": 23,
+            "shooting": 87,
+            "dribbling": 65,
+            "tackling": 65,
+            "heading": 34,
+            "ball_control": 45,
+            "defense": 23
+        },
+        "mental": {
+            "positioning": 23,
+            "vision": 47,
+            "decision_making": 76,
+            "teamwork": 23,
+            "leadership": 67,
+            "composure": 87
+        },
+        "advanced": {
+            "work_rate": 23,
+            "temperament": 23,
+            "crossing": 23,
+            "heading": 23,
+            "positioning_sense": 23,
+            "aggression": 23,
+            "experience": 23,
+            "form": 23,
+            "injury_risk": 23,
+            "potential": 23
+        },
+        "fitness": 100,
+        "form": 100,
+        "injury_proneness": 50,
+        "discipline": 50
+    },
+    {
+        "name": "fgerg",
+        "pos": "FWD",
+        "age": 26,
+        "number": 5,
+        "physical": {
+            "speed": 4,
+            "stamina": 56,
+            "strength": 4,
+            "agility": 65
+        },
+        "technical": {
+            "passing": 65,
+            "shooting": 45,
+            "dribbling": 6,
+            "tackling": 67,
+            "heading": 56,
+            "ball_control": 65,
+            "defense": 23
+        },
+        "mental": {
+            "positioning": 56,
+            "vision": 65,
+            "decision_making": 87,
+            "teamwork": 56,
+            "leadership": 5,
+            "composure": 76
+        },
+        "advanced": {
+            "work_rate": 23,
+            "temperament": 23,
+            "crossing": 23,
+            "heading": 23,
+            "positioning_sense": 23,
+            "aggression": 23,
+            "experience": 56,
+            "form": 56,
+            "injury_risk": 56,
+            "potential": 56
+        },
+        "fitness": 100,
+        "form": 100,
+        "injury_proneness": 50,
+        "discipline": 50
+    },
+    {
+        "name": "gerg",
+        "pos": "GK",
+        "age": 32,
+        "number": 65,
+        "physical": {
+            "speed": 56,
+            "stamina": 65,
+            "strength": 56,
+            "agility": 4
+        },
+        "technical": {
+            "passing": 5,
+            "shooting": 6,
+            "dribbling": 65,
+            "tackling": 45,
+            "heading": 56,
+            "ball_control": 65,
+            "defense": 23
+        },
+        "mental": {
+            "positioning": 56,
+            "vision": 65,
+            "decision_making": 23,
+            "teamwork": 56,
+            "leadership": 65,
+            "composure": 6
+        },
+        "advanced": {
+            "work_rate": 23,
+            "temperament": 23,
+            "crossing": 23,
+            "heading": 23,
+            "positioning_sense": 23,
+            "aggression": 23,
+            "experience": 56,
+            "form": 56,
+            "injury_risk": 56,
+            "potential": 56
+        },
+        "fitness": 100,
+        "form": 100,
+        "injury_proneness": 50,
+        "discipline": 50
+    },
+    {
+        "name": "ergiuyfd",
+        "pos": "DEF",
+        "age": 26,
+        "number": 45,
+        "physical": {
+            "speed": 76,
+            "stamina": 45,
+            "strength": 54,
+            "agility": 65
+        },
+        "technical": {
+            "passing": 54,
+            "shooting": 41,
+            "dribbling": 65,
+            "tackling": 6,
+            "heading": 56,
+            "ball_control": 56,
+            "defense": 23
+        },
+        "mental": {
+            "positioning": 56,
+            "vision": 54,
+            "decision_making": 65,
+            "teamwork": 56,
+            "leadership": 34,
+            "composure": 5
+        },
+        "advanced": {
+            "work_rate": 23,
+            "temperament": 23,
+            "crossing": 23,
+            "heading": 23,
+            "positioning_sense": 23,
+            "aggression": 23,
+            "experience": 56,
+            "form": 56,
+            "injury_risk": 56,
+            "potential": 56
+        },
+        "fitness": 100,
+        "form": 100,
+        "injury_proneness": 50,
+        "discipline": 50
+    },
+    {
+        "name": "rffrwwf",
+        "pos": "MID",
+        "age": 24,
+        "number": 65,
+        "physical": {
+            "speed": 65,
+            "stamina": 54,
+            "strength": 34,
+            "agility": 65
+        },
+        "technical": {
+            "passing": 54,
+            "shooting": 54,
+            "dribbling": 45,
+            "tackling": 56,
+            "heading": 56,
+            "ball_control": 65,
+            "defense": 23
+        },
+        "mental": {
+            "positioning": 56,
+            "vision": 45,
+            "decision_making": 64,
+            "teamwork": 56,
+            "leadership": 56,
+            "composure": 5
+        },
+        "advanced": {
+            "work_rate": 23,
+            "temperament": 23,
+            "crossing": 23,
+            "heading": 23,
+            "positioning_sense": 23,
+            "aggression": 23,
+            "experience": 56,
+            "form": 56,
+            "injury_risk": 56,
+            "potential": 56
+        },
+        "fitness": 100,
+        "form": 100,
+        "injury_proneness": 50,
+        "discipline": 50
+    },
+    {
+        "name": "uikrhrth",
+        "pos": "FWD",
+        "age": 33,
+        "number": 65,
+        "physical": {
+            "speed": 36,
+            "stamina": 45,
+            "strength": 45,
+            "agility": 4
+        },
+        "technical": {
+            "passing": 45,
+            "shooting": 56,
+            "dribbling": 46,
+            "tackling": 45,
+            "heading": 56,
+            "ball_control": 5,
+            "defense": 23
+        },
+        "mental": {
+            "positioning": 56,
+            "vision": 4,
+            "decision_making": 5,
+            "teamwork": 56,
+            "leadership": 45,
+            "composure": 64
+        },
+        "advanced": {
+            "work_rate": 23,
+            "temperament": 23,
+            "crossing": 23,
+            "heading": 23,
+            "positioning_sense": 23,
+            "aggression": 23,
+            "experience": 56,
+            "form": 56,
+            "injury_risk": 56,
+            "potential": 56
+        },
+        "fitness": 100,
+        "form": 100,
+        "injury_proneness": 50,
+        "discipline": 50
+    },
+    {
+        "name": "ghretgerg",
+        "pos": "MID",
+        "age": 29,
+        "number": 65,
+        "physical": {
+            "speed": 45,
+            "stamina": 4,
+            "strength": 5,
+            "agility": 45
+        },
+        "technical": {
+            "passing": 5,
+            "shooting": 4,
+            "dribbling": 54,
+            "tackling": 65,
+            "heading": 56,
+            "ball_control": 45,
+            "defense": 23
+        },
+        "mental": {
+            "positioning": 56,
+            "vision": 5,
+            "decision_making": 64,
+            "teamwork": 56,
+            "leadership": 56,
+            "composure": 55
+        },
+        "advanced": {
+            "work_rate": 23,
+            "temperament": 23,
+            "crossing": 23,
+            "heading": 23,
+            "positioning_sense": 23,
+            "aggression": 23,
+            "experience": 56,
+            "form": 56,
+            "injury_risk": 56,
+            "potential": 56
+        },
+        "fitness": 100,
+        "form": 100,
+        "injury_proneness": 50,
+        "discipline": 50
+    }
+]

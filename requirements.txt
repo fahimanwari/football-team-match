@@ -1,0 +1,32 @@
+# Football Simulation Application Requirements
+# Core Python libraries (usually included with Python)
+# tkinter - GUI framework (built-in)
+# json - JSON handling (built-in)
+# os - Operating system interface (built-in)
+# random - Random number generation (built-in)
+# threading - Threading support (built-in)
+# datetime - Date and time handling (built-in)
+
+# Required external libraries
+numpy>=1.21.0
+matplotlib>=3.5.0
+
+# Optional but recommended for better performance
+# These are dependencies that matplotlib and numpy might need
+# They will be installed automatically when you install the main packages
+
+# Installation instructions:
+# 1. Make sure you have Python 3.7+ installed
+# 2. Install pip if not available:
+#    python -m ensurepip --upgrade
+# 3. Install requirements:
+#    pip install -r requirements.txt
+# 4. Or install individually:
+#    pip install numpy matplotlib
+
+# Alternative installation methods:
+# Using conda (if you have Anaconda):
+# conda install numpy matplotlib
+
+# Using python -m pip:
+# python -m pip install numpy matplotlib 

@@ -1,0 +1,93 @@
+. Formation Selection: intelligent_formation_choice(players)
+Purpose: Automatically selects the best formation for a team based on player positions and their average scores.
+How it works:
+Counts and averages the scores of defenders, midfielders, and forwards.
+Calculates the ratio of each position group.
+Uses a series of if/elif rules to pick a formation (e.g., 4-3-3, 5-3-2, 4-2-3-1) based on which group is strongest and their ratios.
+Defaults to "4-4-2" or "4-3-2-1" if no other rule matches.
+
+
+
+
+. Lineup Optimization: run_ga (Genetic Algorithm)
+Purpose: Finds the best 11-player lineup from the squad to maximize match performance.
+How it works:
+Population: Each individual is a list of 11 unique player indices (a lineup).
+Fitness: For each lineup, simulates a match and scores it by goal difference, possession, shots on target, and fouls.
+Selection: Uses roulette wheel selection based on fitness.
+Crossover: Two-point crossover with repair to ensure 11 unique players.
+Mutation: Swaps or replaces a player in the lineup with another from the squad.
+Evolution: Repeats for a set number of generations, always keeping the best lineup found.
+
+
+
+
+
+
+
+3. Tactics Optimization: run_pso (Particle Swarm Optimization)
+Purpose: Finds the best tactical settings for a team.
+How it works:
+Particles: Each particle is a set of tactical parameters (pressing, width, style, etc.).
+Fitness: For each set of tactics, simulates a match and scores it by goal difference, possession, shots on target, and fouls.
+Update: Each particle updates its position (tactics) based on its own best and the global best found so far.
+Mutation: If the swarm stagnates, applies random changes to escape local optima.
+Result: Returns the best tactical settings found.
+
+
+
+
+
+
+
+
+4. Match Simulation: simulate_match
+Purpose: Simulates a football match between two teams using their lineups and tactics.
+How it works:
+Calculates team strengths using player attributes, formation, tactics, and preparation.
+Simulates 130 possessions, with probabilistic events for build-up, shots, goals, fouls, cards, and injuries.
+Tracks detailed stats (goals, shots, possession, fouls, cards, injuries).
+Provides advice logs at intervals.
+Returns the final score, advice, and match stats.
+
+
+
+
+
+
+
+
+5. Player Scoring: get_player_overall_score(player)
+Purpose: Calculates a single score for each player based on their attributes.
+How it works:
+Weighted sum of:
+Physical (25%): speed, stamina, strength, agility
+Technical (30%): shooting, passing, dribbling, ball control, defense, tackling
+Mental (25%): vision, decision making, leadership, composure
+Advanced (20%): work rate, temperament, crossing, heading, positioning sense, aggression
+Applies modifiers for fitness, form, and fatigue.
+Returns the final score.
+
+
+
+
+
+
+
+
+
+
+6. Substitution Logic: make_substitution
+Purpose: Decides which player to substitute in/out based on match situation and tactics.
+How it works:
+If losing: tries to bring in more attacking players (forwards or attacking midfielders).
+If winning: tries to bring in more defensive players (defenders or defensive midfielders).
+If drawing: tries to change the dynamic based on tactical context.
+Picks the lowest-performing player in the relevant position to substitute out, and the best available substitute to bring in.
+Returns a string describing the substitution or a message if no suitable sub is found.
+
+
+
+
+
+
