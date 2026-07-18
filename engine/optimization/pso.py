@@ -15,7 +15,7 @@ class Particle:
                 # Initialize velocity based on parameter range
                 param_range = max_val - min_val
                 self.velocity[param] = random.uniform(-param_range * 0.1, param_range * 0.1)
-            elif param in ['counter_attack_preference', 'offside_trap']:
+            elif param in ['counter_attack', 'offside_trap']:
                 # Boolean parameters: store as 0 or 1, but handle as discrete
                 self.position[param] = random.choice([0, 1])
                 self.velocity[param] = 0  # No velocity for discrete parameters
@@ -31,11 +31,17 @@ class Particle:
 
         self.pBest_position = self.position.copy()
 
-def calculate_fitness_pso(tactical_settings_particle, team1_players_fixed, team2_players_fixed, 
-                         team1_match_prep_fixed, team2_match_prep_fixed, team2_tactical_settings, 
-                         simulate_match_func, intelligent_formation_choice_func):
+def calculate_fitness_pso(tactical_settings_particle, team1_players_fixed, team2_players_fixed,
+                         team1_match_prep_fixed, team2_match_prep_fixed, team2_tactical_settings,
+                         simulate_match_func, intelligent_formation_choice_func, num_simulations=3):
     """
-    Calculate fitness for PSO particle with robust error handling
+    Calculate fitness for PSO particle with robust error handling.
+
+    Averages several simulations per evaluation (a single match is far too noisy
+    to rank tactics by), and simulates on shallow copies of every player dict —
+    simulate_match mutates players in place (fatigue/is_injured/red_card), so
+    using the caller's real dicts would leak state between evaluations and into
+    the caller's actual squad.
     """
     try:
         # Ensure tactical_settings_particle has all required parameters
@@ -46,45 +52,46 @@ def calculate_fitness_pso(tactical_settings_particle, team1_players_fixed, team2
             current_team1_tactics['formation'] = intelligent_formation_choice_func(team1_players_fixed)
         
         # Ensure boolean parameters are properly set
-        if 'counter_attack_preference' in current_team1_tactics:
-            current_team1_tactics['counter_attack_preference'] = bool(current_team1_tactics['counter_attack_preference'])
+        if 'counter_attack' in current_team1_tactics:
+            current_team1_tactics['counter_attack'] = bool(current_team1_tactics['counter_attack'])
         if 'offside_trap' in current_team1_tactics:
             current_team1_tactics['offside_trap'] = bool(current_team1_tactics['offside_trap'])
         
         # Ensure categorical parameters have valid values
         categorical_defaults = {
-            'passing_style': 'متعادل',
-            'attacking_flanks': 'هر دو',
-            'defensive_pressure': 'عقب‌نشینی'
+            'passing_style': 'Balanced',
+            'attacking_flanks': 'Both',
+            'defensive_pressure': 'Sit Back'
         }
         
         for param, default_value in categorical_defaults.items():
             if param not in current_team1_tactics or current_team1_tactics[param] is None:
                 current_team1_tactics[param] = default_value
         
-        # Simulate the match
-        team1_goals, team2_goals, _, match_stats, _ = simulate_match_func(
-            team1_players_fixed,
-            team2_players_fixed,
-            current_team1_tactics,
-            team2_tactical_settings,
-            team1_match_prep_fixed,
-            team2_match_prep_fixed
-        )
-        
-        # Multi-objective fitness calculation with proper weighting
-        goal_diff = team1_goals - team2_goals
-        
-        # Get match statistics with safe defaults
-        team1_stats = match_stats.get('team1', {})
-        possession_bonus = team1_stats.get('possession', 50) * 0.02  # Small bonus for possession
-        shots_bonus = team1_stats.get('shots_on_target', 0) * 0.3    # Bonus for shots on target
-        fouls_penalty = team1_stats.get('fouls', 0) * 0.15          # Penalty for fouls
-        
-        # Calculate final fitness
-        fitness = goal_diff + possession_bonus + shots_bonus - fouls_penalty
-        
-        return fitness
+        # Simulate several matches and average the fitness
+        total_fitness = 0.0
+        for _ in range(num_simulations):
+            team1_goals, team2_goals, _, match_stats, _ = simulate_match_func(
+                [dict(p) for p in team1_players_fixed],
+                [dict(p) for p in team2_players_fixed],
+                current_team1_tactics,
+                team2_tactical_settings,
+                team1_match_prep_fixed,
+                team2_match_prep_fixed
+            )
+
+            # Multi-objective fitness calculation with proper weighting
+            goal_diff = team1_goals - team2_goals
+
+            # Get match statistics with safe defaults
+            team1_stats = match_stats.get('team1', {})
+            possession_bonus = team1_stats.get('possession', 50) * 0.02  # Small bonus for possession
+            shots_bonus = team1_stats.get('shots_on_target', 0) * 0.3    # Bonus for shots on target
+            fouls_penalty = team1_stats.get('fouls', 0) * 0.15          # Penalty for fouls
+
+            total_fitness += goal_diff + possession_bonus + shots_bonus - fouls_penalty
+
+        return total_fitness / num_simulations
         
     except Exception as e:
         print(f"[PSO] Error in fitness calculation: {e}")
@@ -119,15 +126,19 @@ def run_pso(team1_players_squad, team2_players_fixed, team1_match_prep_fixed, te
         'attacking_width': (0, 100)
     }
     
+    # NOTE: the key must be 'counter_attack' — that's what engine.simulation.
+    # simulate_match actually reads. This was 'counter_attack_preference' for a
+    # long time, which the engine silently ignored: PSO spent effort "optimizing"
+    # a switch that had zero effect on any simulated match.
     discrete_bounds = {
-        'counter_attack_preference': (0, 1),
+        'counter_attack': (0, 1),
         'offside_trap': (0, 1)
     }
     
     categorical_options = {
-        'passing_style': ['کوتاه', 'بلند', 'متعادل'],
-        'attacking_flanks': ['چپ', 'راست', 'هر دو', 'مرکز'],
-        'defensive_pressure': ['پرس بالا', 'متعادل', 'عقب‌نشینی']
+        'passing_style': ['Short', 'Long', 'Balanced'],
+        'attacking_flanks': ['Left', 'Right', 'Both', 'Center'],
+        'defensive_pressure': ['High Press', 'Balanced', 'Sit Back']
     }
     
     # Combine bounds for particle initialization
@@ -155,7 +166,7 @@ def run_pso(team1_players_squad, team2_players_fixed, team1_match_prep_fixed, te
                 current_tactics = particle.position.copy()
                 
                 # Convert discrete parameters to boolean
-                current_tactics['counter_attack_preference'] = bool(current_tactics['counter_attack_preference'])
+                current_tactics['counter_attack'] = bool(current_tactics['counter_attack'])
                 current_tactics['offside_trap'] = bool(current_tactics['offside_trap'])
                 
                 # Evaluate fitness
@@ -246,7 +257,7 @@ def run_pso(team1_players_squad, team2_players_fixed, team1_match_prep_fixed, te
         final_tactics = gBest_position.copy()
         
         # Ensure proper data types
-        final_tactics['counter_attack_preference'] = bool(final_tactics['counter_attack_preference'])
+        final_tactics['counter_attack'] = bool(final_tactics['counter_attack'])
         final_tactics['offside_trap'] = bool(final_tactics['offside_trap'])
         
         # Set formation

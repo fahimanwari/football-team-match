@@ -1,0 +1,692 @@
+[
+    {
+        "name": "ahmad",
+        "pos": "DEF",
+        "age": 29,
+        "number": 1,
+        "role": "",
+        "physical": {
+            "speed": 87,
+            "stamina": 87,
+            "strength": 86,
+            "agility": 87
+        },
+        "technical": {
+            "passing": 87,
+            "shooting": 86,
+            "dribbling": 68,
+            "tackling": 66,
+            "heading": 79,
+            "ball_control": 98,
+            "defense": 77
+        },
+        "mental": {
+            "positioning": 98,
+            "vision": 98,
+            "decision_making": 97,
+            "teamwork": 79,
+            "leadership": 87,
+            "composure": 98
+        },
+        "advanced": {
+            "work_rate": 97,
+            "temperament": 98,
+            "crossing": 100,
+            "heading": 98,
+            "positioning_sense": 79,
+            "aggression": 87,
+            "experience": 79,
+            "form": 76,
+            "injury_risk": 87,
+            "potential": 87
+        },
+        "fitness": 100,
+        "form": 100,
+        "injury_proneness": 50,
+        "discipline": 50
+    },
+    {
+        "name": "mahmod",
+        "pos": "DEF",
+        "age": 25,
+        "number": 2,
+        "role": "",
+        "physical": {
+            "speed": 98,
+            "stamina": 87,
+            "strength": 79,
+            "agility": 87
+        },
+        "technical": {
+            "passing": 79,
+            "shooting": 78,
+            "dribbling": 79,
+            "tackling": 87,
+            "heading": 98,
+            "ball_control": 98,
+            "defense": 98
+        },
+        "mental": {
+            "positioning": 89,
+            "vision": 97,
+            "decision_making": 89,
+            "teamwork": 98,
+            "leadership": 79,
+            "composure": 87
+        },
+        "advanced": {
+            "work_rate": 89,
+            "temperament": 98,
+            "crossing": 97,
+            "heading": 97,
+            "positioning_sense": 98,
+            "aggression": 88,
+            "experience": 68,
+            "form": 61,
+            "injury_risk": 87,
+            "potential": 67
+        },
+        "fitness": 100,
+        "form": 100,
+        "injury_proneness": 50,
+        "discipline": 50
+    },
+    {
+        "name": "akbar",
+        "pos": "DEF",
+        "age": 25,
+        "number": 3,
+        "role": "",
+        "physical": {
+            "speed": 98,
+            "stamina": 76,
+            "strength": 86,
+            "agility": 87
+        },
+        "technical": {
+            "passing": 68,
+            "shooting": 67,
+            "dribbling": 68,
+            "tackling": 67,
+            "heading": 68,
+            "ball_control": 61,
+            "defense": 86
+        },
+        "mental": {
+            "positioning": 87,
+            "vision": 87,
+            "decision_making": 68,
+            "teamwork": 68,
+            "leadership": 76,
+            "composure": 87
+        },
+        "advanced": {
+            "work_rate": 78,
+            "temperament": 86,
+            "crossing": 87,
+            "heading": 87,
+            "positioning_sense": 68,
+            "aggression": 78,
+            "experience": 68,
+            "form": 61,
+            "injury_risk": 86,
+            "potential": 86
+        },
+        "fitness": 100,
+        "form": 100,
+        "injury_proneness": 50,
+        "discipline": 50
+    },
+    {
+        "name": "mashod",
+        "pos": "DEF",
+        "age": 25,
+        "number": 4,
+        "role": "",
+        "physical": {
+            "speed": 87,
+            "stamina": 76,
+            "strength": 86,
+            "agility": 83
+        },
+        "technical": {
+            "passing": 68,
+            "shooting": 87,
+            "dribbling": 87,
+            "tackling": 77,
+            "heading": 53,
+            "ball_control": 58,
+            "defense": 68
+        },
+        "mental": {
+            "positioning": 67,
+            "vision": 86,
+            "decision_making": 68,
+            "teamwork": 76,
+            "leadership": 76,
+            "composure": 78
+        },
+        "advanced": {
+            "work_rate": 98,
+            "temperament": 78,
+            "crossing": 63,
+            "heading": 87,
+            "positioning_sense": 76,
+            "aggression": 87,
+            "experience": 58,
+            "form": 67,
+            "injury_risk": 65,
+            "potential": 53
+        },
+        "fitness": 100,
+        "form": 100,
+        "injury_proneness": 50,
+        "discipline": 50
+    },
+    {
+        "name": "mojahied",
+        "pos": "MID",
+        "age": 25,
+        "number": 5,
+        "role": "",
+        "physical": {
+            "speed": 87,
+            "stamina": 7,
+            "strength": 76,
+            "agility": 76
+        },
+        "technical": {
+            "passing": 87,
+            "shooting": 86,
+            "dribbling": 76,
+            "tackling": 76,
+            "heading": 68,
+            "ball_control": 76,
+            "defense": 56
+        },
+        "mental": {
+            "positioning": 57,
+            "vision": 57,
+            "decision_making": 56,
+            "teamwork": 58,
+            "leadership": 67,
+            "composure": 68
+        },
+        "advanced": {
+            "work_rate": 68,
+            "temperament": 67,
+            "crossing": 57,
+            "heading": 51,
+            "positioning_sense": 76,
+            "aggression": 76,
+            "experience": 76,
+            "form": 71,
+            "injury_risk": 87,
+            "potential": 75
+        },
+        "fitness": 100,
+        "form": 100,
+        "injury_proneness": 50,
+        "discipline": 50
+    },
+    {
+        "name": "mansori",
+        "pos": "MID",
+        "age": 25,
+        "number": 6,
+        "role": "",
+        "physical": {
+            "speed": 98,
+            "stamina": 98,
+            "strength": 98,
+            "agility": 98
+        },
+        "technical": {
+            "passing": 79,
+            "shooting": 79,
+            "dribbling": 87,
+            "tackling": 98,
+            "heading": 98,
+            "ball_control": 81,
+            "defense": 79
+        },
+        "mental": {
+            "positioning": 79,
+            "vision": 98,
+            "decision_making": 72,
+            "teamwork": 78,
+            "leadership": 76,
+            "composure": 86
+        },
+        "advanced": {
+            "work_rate": 67,
+            "temperament": 62,
+            "crossing": 67,
+            "heading": 56,
+            "positioning_sense": 56,
+            "aggression": 51,
+            "experience": 65,
+            "form": 65,
+            "injury_risk": 75,
+            "potential": 76
+        },
+        "fitness": 100,
+        "form": 100,
+        "injury_proneness": 50,
+        "discipline": 50
+    },
+    {
+        "name": "hamidi",
+        "pos": "MID",
+        "age": 25,
+        "number": 7,
+        "role": "",
+        "physical": {
+            "speed": 87,
+            "stamina": 87,
+            "strength": 87,
+            "agility": 87
+        },
+        "technical": {
+            "passing": 87,
+            "shooting": 68,
+            "dribbling": 68,
+            "tackling": 98,
+            "heading": 86,
+            "ball_control": 78,
+            "defense": 87
+        },
+        "mental": {
+            "positioning": 78,
+            "vision": 68,
+            "decision_making": 66,
+            "teamwork": 55,
+            "leadership": 64,
+            "composure": 57
+        },
+        "advanced": {
+            "work_rate": 58,
+            "temperament": 68,
+            "crossing": 75,
+            "heading": 67,
+            "positioning_sense": 67,
+            "aggression": 56,
+            "experience": 66,
+            "form": 61,
+            "injury_risk": 87,
+            "potential": 87
+        },
+        "fitness": 100,
+        "form": 100,
+        "injury_proneness": 50,
+        "discipline": 50
+    },
+    {
+        "name": "kabir",
+        "pos": "FWD",
+        "age": 25,
+        "number": 8,
+        "role": "",
+        "physical": {
+            "speed": 87,
+            "stamina": 87,
+            "strength": 58,
+            "agility": 67
+        },
+        "technical": {
+            "passing": 67,
+            "shooting": 58,
+            "dribbling": 59,
+            "tackling": 67,
+            "heading": 56,
+            "ball_control": 76,
+            "defense": 76
+        },
+        "mental": {
+            "positioning": 86,
+            "vision": 76,
+            "decision_making": 68,
+            "teamwork": 76,
+            "leadership": 68,
+            "composure": 76
+        },
+        "advanced": {
+            "work_rate": 68,
+            "temperament": 68,
+            "crossing": 68,
+            "heading": 56,
+            "positioning_sense": 56,
+            "aggression": 86,
+            "experience": 86,
+            "form": 76,
+            "injury_risk": 96,
+            "potential": 76
+        },
+        "fitness": 100,
+        "form": 100,
+        "injury_proneness": 50,
+        "discipline": 50
+    },
+    {
+        "name": "fawaad",
+        "pos": "FWD",
+        "age": 25,
+        "number": 9,
+        "role": "",
+        "physical": {
+            "speed": 87,
+            "stamina": 68,
+            "strength": 69,
+            "agility": 68
+        },
+        "technical": {
+            "passing": 89,
+            "shooting": 78,
+            "dribbling": 68,
+            "tackling": 67,
+            "heading": 68,
+            "ball_control": 67,
+            "defense": 65
+        },
+        "mental": {
+            "positioning": 66,
+            "vision": 86,
+            "decision_making": 87,
+            "teamwork": 65,
+            "leadership": 57,
+            "composure": 56
+        },
+        "advanced": {
+            "work_rate": 65,
+            "temperament": 76,
+            "crossing": 69,
+            "heading": 78,
+            "positioning_sense": 67,
+            "aggression": 87,
+            "experience": 87,
+            "form": 68,
+            "injury_risk": 96,
+            "potential": 78
+        },
+        "fitness": 100,
+        "form": 100,
+        "injury_proneness": 50,
+        "discipline": 50
+    },
+    {
+        "name": "kazim",
+        "pos": "FWD",
+        "age": 25,
+        "number": 10,
+        "role": "",
+        "physical": {
+            "speed": 87,
+            "stamina": 87,
+            "strength": 76,
+            "agility": 79
+        },
+        "technical": {
+            "passing": 79,
+            "shooting": 79,
+            "dribbling": 79,
+            "tackling": 79,
+            "heading": 79,
+            "ball_control": 79,
+            "defense": 67
+        },
+        "mental": {
+            "positioning": 67,
+            "vision": 68,
+            "decision_making": 69,
+            "teamwork": 76,
+            "leadership": 58,
+            "composure": 68
+        },
+        "advanced": {
+            "work_rate": 68,
+            "temperament": 68,
+            "crossing": 96,
+            "heading": 76,
+            "positioning_sense": 68,
+            "aggression": 67,
+            "experience": 68,
+            "form": 96,
+            "injury_risk": 68,
+            "potential": 67
+        },
+        "fitness": 100,
+        "form": 100,
+        "injury_proneness": 50,
+        "discipline": 50
+    },
+    {
+        "name": "jabar",
+        "pos": "GK",
+        "age": 25,
+        "number": 11,
+        "role": "",
+        "physical": {
+            "speed": 89,
+            "stamina": 79,
+            "strength": 79,
+            "agility": 79
+        },
+        "technical": {
+            "passing": 98,
+            "shooting": 98,
+            "dribbling": 97,
+            "tackling": 87,
+            "heading": 98,
+            "ball_control": 77,
+            "defense": 66
+        },
+        "mental": {
+            "positioning": 98,
+            "vision": 89,
+            "decision_making": 79,
+            "teamwork": 69,
+            "leadership": 68,
+            "composure": 68
+        },
+        "advanced": {
+            "work_rate": 59,
+            "temperament": 87,
+            "crossing": 89,
+            "heading": 69,
+            "positioning_sense": 78,
+            "aggression": 89,
+            "experience": 67,
+            "form": 89,
+            "injury_risk": 98,
+            "potential": 79
+        },
+        "fitness": 100,
+        "form": 100,
+        "injury_proneness": 50,
+        "discipline": 50
+    },
+    {
+        "name": "kalied",
+        "pos": "GK",
+        "age": 25,
+        "number": 12,
+        "role": "",
+        "physical": {
+            "speed": 98,
+            "stamina": 98,
+            "strength": 79,
+            "agility": 79
+        },
+        "technical": {
+            "passing": 98,
+            "shooting": 98,
+            "dribbling": 98,
+            "tackling": 98,
+            "heading": 80,
+            "ball_control": 98,
+            "defense": 78
+        },
+        "mental": {
+            "positioning": 98,
+            "vision": 68,
+            "decision_making": 98,
+            "teamwork": 96,
+            "leadership": 86,
+            "composure": 89
+        },
+        "advanced": {
+            "work_rate": 87,
+            "temperament": 97,
+            "crossing": 87,
+            "heading": 79,
+            "positioning_sense": 87,
+            "aggression": 87,
+            "experience": 87,
+            "form": 86,
+            "injury_risk": 98,
+            "potential": 76
+        },
+        "fitness": 100,
+        "form": 100,
+        "injury_proneness": 50,
+        "discipline": 50
+    },
+    {
+        "name": "kojashir",
+        "pos": "DEF",
+        "age": 25,
+        "number": 17,
+        "role": "",
+        "physical": {
+            "speed": 87,
+            "stamina": 87,
+            "strength": 87,
+            "agility": 99
+        },
+        "technical": {
+            "passing": 87,
+            "shooting": 87,
+            "dribbling": 99,
+            "tackling": 68,
+            "heading": 69,
+            "ball_control": 78,
+            "defense": 86
+        },
+        "mental": {
+            "positioning": 87,
+            "vision": 69,
+            "decision_making": 87,
+            "teamwork": 87,
+            "leadership": 86,
+            "composure": 68
+        },
+        "advanced": {
+            "work_rate": 68,
+            "temperament": 99,
+            "crossing": 86,
+            "heading": 76,
+            "positioning_sense": 69,
+            "aggression": 87,
+            "experience": 68,
+            "form": 68,
+            "injury_risk": 68,
+            "potential": 68
+        },
+        "fitness": 100,
+        "form": 100,
+        "injury_proneness": 50,
+        "discipline": 50
+    },
+    {
+        "name": "baba",
+        "pos": "MID",
+        "age": 25,
+        "number": 14,
+        "role": "",
+        "physical": {
+            "speed": 87,
+            "stamina": 87,
+            "strength": 89,
+            "agility": 87
+        },
+        "technical": {
+            "passing": 67,
+            "shooting": 69,
+            "dribbling": 87,
+            "tackling": 89,
+            "heading": 68,
+            "ball_control": 79,
+            "defense": 67
+        },
+        "mental": {
+            "positioning": 75,
+            "vision": 87,
+            "decision_making": 68,
+            "teamwork": 55,
+            "leadership": 76,
+            "composure": 69
+        },
+        "advanced": {
+            "work_rate": 96,
+            "temperament": 97,
+            "crossing": 96,
+            "heading": 65,
+            "positioning_sense": 98,
+            "aggression": 98,
+            "experience": 98,
+            "form": 86,
+            "injury_risk": 75,
+            "potential": 67
+        },
+        "fitness": 100,
+        "form": 100,
+        "injury_proneness": 50,
+        "discipline": 50
+    },
+    {
+        "name": "najib",
+        "pos": "FWD",
+        "age": 25,
+        "number": 15,
+        "role": "",
+        "physical": {
+            "speed": 98,
+            "stamina": 98,
+            "strength": 98,
+            "agility": 79
+        },
+        "technical": {
+            "passing": 98,
+            "shooting": 79,
+            "dribbling": 79,
+            "tackling": 79,
+            "heading": 79,
+            "ball_control": 78,
+            "defense": 70
+        },
+        "mental": {
+            "positioning": 97,
+            "vision": 89,
+            "decision_making": 79,
+            "teamwork": 87,
+            "leadership": 89,
+            "composure": 98
+        },
+        "advanced": {
+            "work_rate": 98,
+            "temperament": 98,
+            "crossing": 97,
+            "heading": 98,
+            "positioning_sense": 98,
+            "aggression": 98,
+            "experience": 86,
+            "form": 78,
+            "injury_risk": 87,
+            "potential": 87
+        },
+        "fitness": 100,
+        "form": 100,
+        "injury_proneness": 50,
+        "discipline": 50
+    }
+]

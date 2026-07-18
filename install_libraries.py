@@ -69,7 +69,8 @@ def main():
     # Required libraries
     libraries = [
         "numpy>=1.21.0",
-        "matplotlib>=3.5.0"
+        "matplotlib>=3.5.0",
+        "PySide6>=6.5.0",
     ]
     
     print("\n📋 Installing required libraries...")
@@ -83,15 +84,15 @@ def main():
     print("\n" + "=" * 50)
     if success_count == len(libraries):
         print("🎉 All libraries installed successfully!")
-        print("You can now run the application with: python app.py")
+        print("You can now run the application with: python app_qt.py")
     else:
         print(f"⚠️  {len(libraries) - success_count} libraries failed to install")
         print("Please try installing them manually:")
-        print("pip install numpy matplotlib")
-    
+        print("pip install numpy matplotlib PySide6")
+
     print("\n📝 Alternative installation methods:")
     print("1. Using conda: conda install numpy matplotlib")
-    print("2. Using python -m pip: python -m pip install numpy matplotlib")
+    print("2. Using python -m pip: python -m pip install numpy matplotlib PySide6")
     print("3. Download from: https://pypi.org/")
 
 if __name__ == "__main__":

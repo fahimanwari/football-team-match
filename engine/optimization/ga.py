@@ -1,7 +1,7 @@
 import random
 # from app import simulate_match, intelligent_formation_choice, select_best_players # Removed circular import
 
-def calculate_fitness(chromosome_indices, all_players, team2_players, team1_fixed_tactics, team2_fixed_tactics, team1_fixed_match_prep, team2_fixed_match_prep, simulate_match_func):
+def calculate_fitness(chromosome_indices, all_players, team2_players, team1_fixed_tactics, team2_fixed_tactics, team1_fixed_match_prep, team2_fixed_match_prep, simulate_match_func, num_simulations=3):
     # Ensure chromosome_indices has 11 unique players
     if len(set(chromosome_indices)) != 11:
         return -1000 # Penalize invalid lineups
@@ -44,34 +44,44 @@ def calculate_fitness(chromosome_indices, all_players, team2_players, team1_fixe
     if not team1_fixed_match_prep or not team2_fixed_match_prep:
         return -1000
 
-    # Simulate the match
-    try:
-        result = simulate_match_func(
-            team1_selected_players,
-            team2_players, # Fixed opponent players
-            team1_fixed_tactics, # Fixed tactics for Team 1 (GA will optimize players based on this)
-            team2_fixed_tactics, # Fixed opponent tactics
-            team1_fixed_match_prep, # Fixed match prep for Team 1
-            team2_fixed_match_prep # Fixed opponent match prep
-        )
-        if result is None or any(r is None for r in result[:2]):
+    # A single simulated match is an extremely noisy fitness signal (one lucky
+    # bounce can outrank a genuinely better lineup), so average several
+    # simulations per evaluation. Each simulation gets shallow copies of every
+    # player dict: simulate_match mutates its players in place (fatigue,
+    # is_injured, red_card — see Phase 8), so simulating with the caller's real
+    # dicts would leak one evaluation's fatigue/red cards into the next AND into
+    # the caller's actual squad, permanently. The engine only writes top-level
+    # keys, so dict(p) is a sufficient copy.
+    total_fitness = 0.0
+    for _ in range(num_simulations):
+        try:
+            result = simulate_match_func(
+                [dict(p) for p in team1_selected_players],
+                [dict(p) for p in team2_players], # Fixed opponent players
+                team1_fixed_tactics, # Fixed tactics for Team 1 (GA will optimize players based on this)
+                team2_fixed_tactics, # Fixed opponent tactics
+                team1_fixed_match_prep, # Fixed match prep for Team 1
+                team2_fixed_match_prep # Fixed opponent match prep
+            )
+            if result is None or any(r is None for r in result[:2]):
+                return -1000
+            team1_goals, team2_goals, advice_log, match_stats, _ = result
+        except Exception as e:
             return -1000
-        team1_goals, team2_goals, advice_log, match_stats = result
-    except Exception as e:
-        return -1000
 
-    # Multi-objective fitness: tune these weights as desired
-    try:
-        fitness = team1_goals - team2_goals
-        # Add bonuses/penalties for other stats (tune weights as needed)
-        fitness += match_stats['team1'].get('possession', 0) * 0.05  # Bonus for possession
-        fitness += match_stats['team1'].get('shots_on_target', 0) * 0.2  # Bonus for shots on target
-        fitness -= match_stats['team1'].get('fouls', 0) * 0.1  # Penalty for fouls
-    except Exception as e:
-        # Fallback to just goal difference
-        fitness = team1_goals - team2_goals
+        # Multi-objective fitness: tune these weights as desired
+        try:
+            fitness = team1_goals - team2_goals
+            # Add bonuses/penalties for other stats (tune weights as needed)
+            fitness += match_stats['team1'].get('possession', 0) * 0.05  # Bonus for possession
+            fitness += match_stats['team1'].get('shots_on_target', 0) * 0.2  # Bonus for shots on target
+            fitness -= match_stats['team1'].get('fouls', 0) * 0.1  # Penalty for fouls
+        except Exception as e:
+            # Fallback to just goal difference
+            fitness = team1_goals - team2_goals
+        total_fitness += fitness
 
-    return fitness
+    return total_fitness / num_simulations
 
 def create_initial_population(population_size, num_players_in_squad):
     population = []
@@ -89,7 +99,7 @@ def selection(population, fitnesses, num_parents_to_select):
 
     selected_parents = []
     # Create a list of (chromosome, fitness) pairs, filtering out negative fitness for selection probability
-    weighted_population = [(pop[i], max(0, fitnesses[i])) for i, pop in enumerate(population)]
+    weighted_population = [(pop, max(0, fitnesses[i])) for i, pop in enumerate(population)]
     
     # If all fitnesses are 0 after max(0,f), fall back to random selection
     if sum(w[1] for w in weighted_population) == 0:
@@ -164,12 +174,16 @@ def mutation(chromosome, mutation_rate, num_players_in_squad):
 
 def run_ga(all_players_squad, team2_players_fixed, team1_tactics_fixed, team2_tactics_fixed, team1_match_prep_fixed, team2_match_prep_fixed,
            simulate_match_func, intelligent_formation_choice_func, select_best_players_func, # New arguments
-           population_size=50, num_generations=100, mutation_rate=0.05, crossover_rate=0.8):
+           population_size=30, num_generations=40, mutation_rate=0.05, crossover_rate=0.8):
+    # Defaults were 50/100 back when fitness ran a single simulation; with
+    # calculate_fitness now averaging 3 simulations per evaluation, 30/40 keeps
+    # total runtime in the same ballpark while each evaluation is far less noisy —
+    # a better trade than many generations chasing lucky one-off results.
     num_players_in_squad = len(all_players_squad)
     # Population size management for large squads
     if num_players_in_squad > 25:
-        population_size = 30
-        num_generations = 50
+        population_size = 20
+        num_generations = 30
     if num_players_in_squad < 11:
         raise ValueError("Squad must have at least 11 players for GA.")
 

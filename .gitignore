@@ -1,3 +1,16 @@
+# Secrets — never commit. The GitHub token lives here; the previous entry was
+# misspelled ("gethub.txt"), which left the real file unprotected.
+github.txt
 gethub.txt
+*.token
 __pycache__/
 *.pyc
+
+# PyInstaller build output (packaging/app_qt.spec) — platform-specific binaries,
+# don't belong in git. See update-checklist.md Phase 7.
+build/
+dist/
+*.spec.bak
+
+# Local match-history database (persistence/match_history.py) — user data, not code.
+team_data/match_history.db

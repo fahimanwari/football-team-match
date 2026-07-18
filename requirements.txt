@@ -1,6 +1,5 @@
 # Football Simulation Application Requirements
 # Core Python libraries (usually included with Python)
-# tkinter - GUI framework (built-in)
 # json - JSON handling (built-in)
 # os - Operating system interface (built-in)
 # random - Random number generation (built-in)
@@ -10,6 +9,16 @@
 # Required external libraries
 numpy>=1.21.0
 matplotlib>=3.5.0
+
+# Testing (see tests/)
+pytest>=7.0.0
+
+# Qt UI (app_qt.py)
+PySide6>=6.5.0
+
+# Packaging (see packaging/app_qt.spec + update-checklist.md Phase 7) — only
+# needed if you're building a standalone executable, not to run the app itself.
+# pyinstaller>=6.0.0
 
 # Optional but recommended for better performance
 # These are dependencies that matplotlib and numpy might need
@@ -22,11 +31,12 @@ matplotlib>=3.5.0
 # 3. Install requirements:
 #    pip install -r requirements.txt
 # 4. Or install individually:
-#    pip install numpy matplotlib
+#    pip install numpy matplotlib PySide6
 
 # Alternative installation methods:
 # Using conda (if you have Anaconda):
 # conda install numpy matplotlib
+# pip install PySide6
 
 # Using python -m pip:
-# python -m pip install numpy matplotlib 
+# python -m pip install numpy matplotlib PySide6 
